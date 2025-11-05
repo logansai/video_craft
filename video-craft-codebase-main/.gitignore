@@ -1,0 +1,26 @@
+# Next.js
+node_modules
+.next
+out
+.cache
+.next-server
+build
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.iml
+
+# Environment variables
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Notes files
+*.log
+*.notes

@@ -1,0 +1,32 @@
+/* Jua Font */
+@font-face {
+  font-family: "Jua";
+  src: url("Jua-Regular.woff2") format("woff2"),
+    url("Jua-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+/* 
+@font-face {
+  font-family: "Jua";
+  src: url("Jua-Bold.woff2") format("woff2"),
+    url("Jua-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Jua";
+  src: url("Jua-Italic.woff2") format("woff2"),
+    url("Jua-Italic.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Jua";
+  src: url("Jua-Bold-Italic.woff2") format("woff2"),
+    url("Jua-Bold-Italic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+} */
